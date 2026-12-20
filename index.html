@@ -12,39 +12,11 @@
 <meta property="og:description" content="Пишу и настраиваю плагины для Minecraft. Проекты, цены и контакты.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⛏️%3C/text%3E%3C/svg%3E">
 <script>
-(function(){try{var t=localStorage.getItem('jz-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})();
+(function(){try{var t=localStorage.getItem('studio-theme')||'light';document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})();
 </script>
 <script>document.documentElement.className+=' js';
 try{if(localStorage.getItem('jz-lang')==='en')document.documentElement.lang='en'}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="src/style.css">
-
-<style>
-.project-card{display:flex;flex-direction:column;align-items:stretch}
-.project-shot{height:208px;margin:-8px -8px 24px;position:relative;overflow:hidden;border-radius:16px;background:linear-gradient(135deg,var(--green-softer),var(--gold-soft));border:1px solid var(--line);display:grid;place-items:center}
-.project-shot img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.project-shot span{position:relative;z-index:1;padding:8px 14px;border-radius:10px;background:rgba(20,35,27,.72);color:#fff;font-family:"Unbounded",sans-serif;font-size:15px;letter-spacing:.02em}
-.project-shot img:not([src]),.project-shot img[src=""]{display:none}
-.project-more{margin-top:22px;align-self:flex-start;padding:11px 20px;font-size:15px}
-.project-dialog{max-width:760px;max-height:min(88vh,900px);overflow:auto}
-.project-dialog .dlg-head{padding-bottom:14px}
-.project-dialog .dlg-head h3{font-family:"Unbounded",sans-serif}
-.project-dialog-body{padding:0 24px 26px}
-.project-dialog-image{width:100%;max-height:260px;object-fit:cover;border-radius:16px;background:var(--tint);border:1px solid var(--line); display:block;}
-.project-dialog-desc{color:var(--ink-soft);margin:18px 0 22px;white-space:pre-line}
-.project-dialog-actions{display:flex;gap:12px;flex-wrap:wrap}
-.project-dialog-actions .btn{font-size:15px;padding:12px 20px;text-decoration:none;text-align:center}
-.project-dialog-actions .btn[hidden]{display:none!important}
-.project-dialog-actions .back-btn{background:var(--bg-soft);color:var(--ink);border:1px solid var(--line);box-shadow:none}
-.project-dialog-actions .back-btn:hover{background:var(--green-softer)}
-.project-status{display:inline-flex;margin:0 0 10px;padding:5px 11px;border-radius:999px;background:var(--gold-soft);color:var(--gold-ink);font-size:13px;font-weight:800}
-.project-status[hidden]{display:none!important}
-@media(max-width:560px){.project-dialog-image{max-height:170px}.project-shot{height:184px}.project-dialog{max-height:92vh}.project-dialog-body{padding:0 18px 22px}.project-dialog-actions{display:grid}.project-dialog-actions .btn{width:100%}}
-</style>
-
-</head>
+<link rel="stylesheet" href="/portfolio/style.css"></head>
 <body>
 <div class="blobs" aria-hidden="true">
   <i style="--s:42vw;--x:-8%;--y:-10%;--d:30s"></i>
@@ -54,10 +26,10 @@ try{if(localStorage.getItem('jz-lang')==='en')document.documentElement.lang='en'
 <div class="pg" aria-hidden="true"></div>
 <header>
   <div class="wrap">
-    <a class="logo" href="#top">Jefoze</a>
+    <a class="logo" href="#top"><span class="mark">✳</span>Jefoze</a>
     <div class="hdr-right">
       <nav id="nav" data-i18n-aria="nav.label">
-        <a href="#about" data-i18n="nav.about">Обо мне</a><a href="#projects" data-i18n="nav.projects">Проекты</a><a href="#prices" data-i18n="nav.prices">Цены</a><a href="#contacts" data-i18n="nav.contacts">Контакты</a>
+        <a href="#projects" data-i18n="nav.projects">Проекты</a><a href="#about" data-i18n="nav.about">Обо мне</a><a href="#prices" data-i18n="nav.prices">Цены</a><a href="#contacts" data-i18n="nav.contacts">Контакты</a>
       </nav>
       <div class="tools">
         <button type="button" class="icon-btn" id="theme-btn" aria-label="Включить тёмную тему"><span aria-hidden="true">☾</span></button>
@@ -70,42 +42,63 @@ try{if(localStorage.getItem('jz-lang')==='en')document.documentElement.lang='en'
 
 <main id="top">
   <div class="hero">
-    <div class="sparks" aria-hidden="true">
-      <i style="--x:7%;--s:9px;--c:var(--spark1);--du:14s;--dl:-2s"></i><i style="--x:19%;--s:14px;--c:var(--spark2);--du:17s;--dl:-9s"></i><i style="--x:31%;--s:8px;--c:var(--spark1);--du:12s;--dl:-5s"></i><i style="--x:44%;--s:12px;--c:var(--spark2);--du:16s;--dl:-12s"></i>
-      <i style="--x:56%;--s:9px;--c:var(--spark1);--du:13s;--dl:-1s"></i><i style="--x:69%;--s:15px;--c:var(--spark2);--du:19s;--dl:-7s"></i><i style="--x:82%;--s:10px;--c:var(--spark1);--du:15s;--dl:-10s"></i><i style="--x:93%;--s:12px;--c:var(--spark2);--du:17s;--dl:-4s"></i>
-    </div>
+    
     <div class="wrap">
-      <h1 aria-label="Jefoze"><span aria-hidden="true"><i style="--i:0">J</i><i style="--i:1">e</i><i style="--i:2">f</i><i style="--i:3">o</i><i style="--i:4">z</i><i style="--i:5">e</i></span></h1>
-      <div class="hero-row">
-        <div>
+      <div class="hero-row"><div class="stage" tabindex="0" role="img" aria-label="3D · ↔"><img src="/portfolio/assets/bot.png" alt=""></div>
+        <div class="intro"><div class="eyebrow">Minecraft Plugin Developer</div><h1 aria-label="Jefoze"><span aria-hidden="true"><i style="--i:0">J</i><i style="--i:1">e</i><i style="--i:2">f</i><i style="--i:3">o</i><i style="--i:4">z</i><i style="--i:5">e</i></span></h1>
           <p class="lead" data-i18n-html="hero.lead">Александр, 16 лет. Пишу и настраиваю <b>плагины для Minecraft</b>. Уровень — Middle.</p>
           <p class="doing"><span data-i18n="hero.doing">Сейчас делаю:</span> <b id="tw">плагины для Paper</b><span class="caret" aria-hidden="true"></span></p>
-          <div><button type="button" class="btn gold js-soc" data-i18n="hero.btn">Я в соцсетях</button></div>
-          <div class="chips"><span data-i18n="hero.chip1">Узбекистан</span><span data-i18n="hero.chip2">12–16 часов в неделю</span><span data-i18n="hero.chip3">Paper 1.21.6+</span></div>
+          <div class="actions"><button type="button" class="btn gold js-soc" data-i18n="hero.btn">Я в соцсетях</button> <a class="btn ghost" href="#projects" data-i18n="projects.h2">Мои проекты</a></div>
+          <div class="spin"><span>↔</span><b lang="ru">Вращайте меня</b><b lang="en">Drag to rotate</b></div><div class="chips"><span data-i18n="hero.chip1">Узбекистан</span><span data-i18n="hero.chip2">12–16 часов в неделю</span><span data-i18n="hero.chip3">Paper 1.21.6+</span></div>
         </div>
-        <svg class="cubes" viewBox="-80 0 160 170" role="img" aria-label="Стопка кубов — по одному на каждый плагин">
-          <defs>
-            <g id="cb">
-              <polygon points="0,-35 30,-20 0,-5 -30,-20" fill="var(--t)"/>
-              <polygon points="-30,-20 0,-5 0,30 -30,15" fill="var(--l)"/>
-              <polygon points="30,-20 0,-5 0,30 30,15" fill="var(--r)"/>
-            </g>
-          </defs>
-          <g class="cu c1"><use href="#cb" x="-30" y="100" style="--t:#cfe3d6;--l:#8fbfa4;--r:#5f9578"/></g>
-          <g class="cu c2"><use href="#cb" x="30" y="100" style="--t:#e7dcc3;--l:#c9a96e;--r:#a8823f"/></g>
-          <g class="cu c3"><use href="#cb" x="0" y="115" style="--t:#bcdccb;--l:#79a98d;--r:#4c7a62"/></g>
-          <g class="cu c4"><use href="#cb" x="0" y="80" style="--t:#dcebe2;--l:#9ec3ad;--r:#6f987f"/></g>
-        </svg>
+        
       </div>
     </div>
-    <div class="ticker" aria-hidden="true"><div class="tk">
-      <div><span>GribCam</span><span>GCosmetics</span><span>JefTrade</span><span>JefCoins</span><span>JefCases</span><span>Paper 1.21.6+</span><span data-i18n="ticker.end">Minecraft-плагины</span></div>
-      <div><span>GribCam</span><span>GCosmetics</span><span>JefTrade</span><span>JefCoins</span><span>JefCases</span><span>Paper 1.21.6+</span><span data-i18n="ticker.end">Minecraft-плагины</span></div>
-    </div></div>
+    
   </div>
 
+  <section class="sheet" id="projects">
+    <div class="wrap"><div class="label" data-i18n="nav.projects"></div>
+      <h2 data-rv data-i18n="projects.h2">Мои проекты</h2>
+      <p class="sub" data-rv data-i18n="projects.sub">Пять проектов для Minecraft-серверов.</p>
+      <div class="gallery"><div class="cards">
+        <article class="card project-card">
+          <button type="button" class="project-shot" aria-haspopup="dialog"><img src="/portfolio/assets/GribCam-U8JTeMf5.png" alt="Скриншот проекта GribCam" loading="lazy"><span aria-hidden="true">⤢</span></button>
+          <h3>GribCam</h3><p data-i18n="proj.gcam">GribCam — плагин для управления игровыми камерами через компьютер и наблюдения за миром Minecraft.</p>
+          <div class="tags"><span data-i18n="tag.cameras">Камеры</span><span class="r" data-i18n="tag.closed">Закрытый код</span></div>
+          <button type="button" class="btn project-more" data-project="gribcam" data-i18n="projects.more">Подробнее</button>
+        </article>
+        <article class="card project-card">
+          <button type="button" class="project-shot" aria-haspopup="dialog"><img src="/portfolio/assets/GCosmetics-DUVPf0yC.png" alt="Скриншот проекта GCosmetics" loading="lazy"><span aria-hidden="true">⤢</span></button>
+          <h3>GCosmetics</h3><p data-i18n="proj.gcos">GCosmetics — плагин с косметическими предметами, которые игроки могут носить на голове, спине и руке.</p>
+          <div class="tags"><span data-i18n="tag.cosmetics">Косметика</span><span class="r" data-i18n="tag.closed">Закрытый код</span></div>
+          <button type="button" class="btn project-more" data-project="gcosmetics" data-i18n="projects.more">Подробнее</button>
+        </article>
+        <article class="card project-card">
+          <button type="button" class="project-shot" aria-haspopup="dialog"><img src="/portfolio/assets/JefTrade-B94Uo1LT.png" alt="Скриншот проекта JefTrade" loading="lazy"><span aria-hidden="true">⤢</span></button>
+          <h3>JefTrade</h3><p data-i18n="proj.trade">JefTrade для Paper 1.21.8 — плагин безопасного обмена предметами, валютой и опытом с защитой от дюпов и обмана.</p>
+          <div class="tags"><span>GUI</span><span data-i18n="tag.currency">Валюта</span><span>XP</span><a href="https://github.com/Jefoze/JefTrade" target="_blank" rel="noopener" data-i18n="tag.open">Открытый код</a></div>
+          <button type="button" class="btn project-more" data-project="jeftrade" data-i18n="projects.more">Подробнее</button>
+        </article>
+        <article class="card project-card">
+          <button type="button" class="project-shot" aria-haspopup="dialog"><img src="/portfolio/assets/JefCoins-pE5v4_zv.png" alt="Скриншот проекта JefCoins" loading="lazy"><span aria-hidden="true">⤢</span></button>
+          <h3>JefCoins</h3><p data-i18n="proj.coins">JefCoins для Paper 1.21.6+ — плагин экономики с банковским меню, переводами между игроками и историей транзакций.</p>
+          <div class="tags"><span data-i18n="tag.economy">Экономика</span><span>Paper 1.21.6+</span><a href="https://github.com/Jefoze/JefCoins" target="_blank" rel="noopener" data-i18n="tag.open">Открытый код</a></div>
+          <button type="button" class="btn project-more" data-project="jefcoins" data-i18n="projects.more">Подробнее</button>
+        </article>
+        <article class="card project-card">
+          <button type="button" class="project-shot" aria-haspopup="dialog"><img src="/portfolio/assets/JefCases-DB8aBl5l.png" alt="Скриншот интерфейса JefCases" loading="lazy"><span aria-hidden="true">⤢</span></button>
+          <h3>JefCases</h3><p data-i18n="proj.cases">JefCases — система открытия кейсов с разными анимациями и наградами.</p>
+          <div class="tags"><span data-i18n="tag.cases">Кейсы</span><span class="r" data-i18n="tag.closed">Закрытый код</span></div>
+          <button type="button" class="btn project-more" data-project="jefcases" data-i18n="projects.more">Подробнее</button>
+        </article>
+      </div>
+      </div><p class="note" data-rv data-i18n-html="projects.note"><b>Открытый код есть только у JefTrade и JefCoins.</b> Исходники GribCam, GCosmetics и JefCases закрыты. В двух проектах я сохраняю уникальный код в тайне, в третьем — не публикую его по просьбе автора.</p>
+    </div>
+  </section>
+
   <section class="sheet" id="about">
-    <div class="wrap">
+    <div class="wrap"><div class="label" data-i18n="nav.about"></div>
       <h2 data-rv data-i18n="about.h2">Пишу плагины, которые работают на сервере без сюрпризов</h2>
       <div class="about">
         <div data-rv>
@@ -121,48 +114,8 @@ try{if(localStorage.getItem('jz-lang')==='en')document.documentElement.lang='en'
     </div>
   </section>
 
-  <section class="sheet" id="projects">
-    <div class="wrap">
-      <h2 data-rv data-i18n="projects.h2">Мои проекты</h2>
-      <p class="sub" data-rv data-i18n="projects.sub">Пять проектов для Minecraft-серверов.</p>
-      <div class="cards" data-rvc="up">
-        <article class="card project-card">
-          <div class="project-shot"><img src="src/GribCam.png" alt="Скриншот проекта GribCam" loading="lazy"></div>
-          <h3>GribCam</h3><p data-i18n="proj.gcam">GribCam — плагин для управления игровыми камерами через компьютер и наблюдения за миром Minecraft.</p>
-          <div class="tags"><span data-i18n="tag.cameras">Камеры</span><span class="r" data-i18n="tag.closed">Закрытый код</span></div>
-          <button type="button" class="btn project-more" data-project="gribcam" data-i18n="projects.more">Подробнее</button>
-        </article>
-        <article class="card project-card">
-          <div class="project-shot"><img src="src/GCosmetics.png" alt="Скриншот проекта GCosmetics" loading="lazy"></div>
-          <h3>GCosmetics</h3><p data-i18n="proj.gcos">GCosmetics — плагин с косметическими предметами, которые игроки могут носить на голове, спине и руке.</p>
-          <div class="tags"><span data-i18n="tag.cosmetics">Косметика</span><span class="r" data-i18n="tag.closed">Закрытый код</span></div>
-          <button type="button" class="btn project-more" data-project="gcosmetics" data-i18n="projects.more">Подробнее</button>
-        </article>
-        <article class="card project-card">
-          <div class="project-shot"><img src="src/JefTrade.png" alt="Скриншот проекта JefTrade" loading="lazy"></div>
-          <h3>JefTrade</h3><p data-i18n="proj.trade">JefTrade для Paper 1.21.8 — плагин безопасного обмена предметами, валютой и опытом с защитой от дюпов и обмана.</p>
-          <div class="tags"><span>GUI</span><span data-i18n="tag.currency">Валюта</span><span>XP</span><a href="https://github.com/Jefoze/JefTrade" target="_blank" rel="noopener" data-i18n="tag.open">Открытый код</a></div>
-          <button type="button" class="btn project-more" data-project="jeftrade" data-i18n="projects.more">Подробнее</button>
-        </article>
-        <article class="card project-card">
-          <div class="project-shot"><img src="src/JefCoins.png" alt="Скриншот проекта JefCoins" loading="lazy"></div>
-          <h3>JefCoins</h3><p data-i18n="proj.coins">JefCoins для Paper 1.21.6+ — плагин экономики с банковским меню, переводами между игроками и историей транзакций.</p>
-          <div class="tags"><span data-i18n="tag.economy">Экономика</span><span>Paper 1.21.6+</span><a href="https://github.com/Jefoze/JefCoins" target="_blank" rel="noopener" data-i18n="tag.open">Открытый код</a></div>
-          <button type="button" class="btn project-more" data-project="jefcoins" data-i18n="projects.more">Подробнее</button>
-        </article>
-        <article class="card project-card">
-          <div class="project-shot"><img src="src/JefCases.png" alt="Скриншот интерфейса JefCases" loading="lazy"></div>
-          <h3>JefCases</h3><p data-i18n="proj.cases">JefCases — система открытия кейсов с разными анимациями и наградами.</p>
-          <div class="tags"><span data-i18n="tag.cases">Кейсы</span><span class="r" data-i18n="tag.release">Release</span></div>
-          <button type="button" class="btn project-more" data-project="jefcases" data-i18n="projects.more">Подробнее</button>
-        </article>
-      </div>
-      <p class="note" data-rv data-i18n-html="projects.note"><b>Почему GribCam и GCosmetics закрыты.</b> Эти плагины сделаны на заказ, и заказчик попросил сохранить исходный код конфиденциальным. Код JefCases, JefTrade и JefCoins открыт — его можно посмотреть на <a href="https://github.com/Jefoze" target="_blank" rel="noopener">GitHub</a>.</p>
-    </div>
-  </section>
-
   <section class="sheet" id="prices">
-    <div class="wrap">
+    <div class="wrap"><div class="label" data-i18n="nav.prices"></div>
       <h2 data-rv data-i18n="prices.h2">Услуги и цены</h2>
       <p class="sub" data-rv data-i18n="prices.sub">Итоговая цена зависит от задачи и сложности плагина. Называю её до начала работы.</p>
       <div class="prices" data-rvc="p">
@@ -178,10 +131,10 @@ try{if(localStorage.getItem('jz-lang')==='en')document.documentElement.lang='en'
   </section>
 
   <section class="sheet" id="contacts">
-    <div class="wrap">
+    <div class="wrap"><div class="label" data-i18n="nav.contacts"></div>
       <h2 data-rv data-i18n="contacts.h2">Есть идея для плагина?</h2>
       <p class="sub" data-rv data-i18n="contacts.sub">Напишите, что нужно сделать или настроить, — я оценю задачу и отвечу с ценой. Все контакты — по кнопке.</p>
-      <div data-rv="p" style="display:inline-block"><button type="button" class="btn js-soc" data-i18n="hero.btn">Я в соцсетях</button></div>
+      <div class="links"><a href="https://t.me/Jefoze_dev">Telegram ↗</a><a href="https://github.com/Jefoze">GitHub ↗</a></div><div><button type="button" class="btn js-soc" data-i18n="hero.btn">Я в соцсетях</button></div>
     </div>
   </section>
 </main>
@@ -189,26 +142,38 @@ try{if(localStorage.getItem('jz-lang')==='en')document.documentElement.lang='en'
 <footer><div class="wrap"><span data-i18n="footer.copy">© 2026 Jefoze — Узбекистан</span><a href="#top" data-i18n="footer.top">Наверх</a></div></footer>
 
 <dialog id="project-dialog" class="project-dialog" aria-labelledby="project-dialog-title">
-  <div class="dlg-head"><h3 id="project-dialog-title">Проект</h3><button type="button" class="x" id="project-close" aria-label="Закрыть">×</button></div>
-  <div class="project-dialog-body">
-    <span class="project-status" id="project-status" hidden></span>
-    <img class="project-dialog-image" id="project-image" src="src/JefCases.png" alt="">
-    <p class="project-dialog-desc" id="project-description"></p>
-    <div class="project-dialog-actions">
-      <a class="btn" id="project-code" href="#" target="_blank" rel="noopener" hidden>Открыть исходный код</a>
-      <a class="btn" id="project-bm" href="#" target="_blank" rel="noopener" hidden>Black Minecraft</a>
-      <button type="button" class="btn back-btn" id="project-back">Назад</button>
-    </div>
+ <div class="case-shell">
+  <div class="case-bar">
+   <button id="project-back" type="button">Назад</button>
+   <div class="case-pager"><button id="prev-case">←</button><span id="case-count"></span><button id="next-case">→</button></div>
+   <button id="project-close" class="x" type="button">×</button>
   </div>
+  <div class="case-scroll">
+   <div class="case-layout">
+    <div class="case-visual">
+     <h3 id="project-dialog-title"></h3>
+     <button id="expand-case"><img id="project-image" alt=""><span aria-hidden="true">⤢</span></button>
+    </div>
+    <div class="case-copy">
+     <span id="project-status"></span>
+     <div id="project-description"></div>
+     <div class="case-links">
+      <a id="project-code" target="_blank" rel="noopener" hidden></a>
+      <a id="project-bm" target="_blank" rel="noopener" hidden></a>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
 </dialog>
 
 <dialog id="soc" aria-labelledby="soc-title">
   <div class="dlg-head"><h3 id="soc-title" data-i18n="dlg.title">Я в соцсетях</h3><button type="button" class="x" id="soc-close" data-i18n-aria="dlg.close" aria-label="Закрыть">×</button></div>
   <ul class="soc">
-    <li><a href="https://t.me/Jefoze_dev" target="_blank" rel="noopener">Telegram <span>@Jefoze_dev</span></a></li>
-    <li><a href="https://github.com/Jefoze" target="_blank" rel="noopener">GitHub <span>Jefoze</span></a></li>
-    <li><a href="https://jefoze.vercel.app/" target="_blank" rel="noopener"><span data-i18n="dlg.site">Сайт</span> <span>jefoze.vercel.app</span></a></li>
-    <li><div class="off">Discord <span>Jefoze</span></div></li>
+    <li><a href="https://t.me/Jefoze_dev" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M21.7 4.2 18.4 20q-.3 1.4-1.6.6l-6.5-4.9q-.7-.6.2-1.5l7-6.6q.4-.6-.4-.2L7.7 13.5q-.7.4-1.6.1L2 12.3q-1.5-.6.2-1.3L20.4 3.4q1.6-.6 1.3.8Z"/></svg><span>Telegram<small>@Jefoze_dev</small></span></a></li>
+    <li><a href="https://github.com/Jefoze" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 22v-3c-4 1-4-2-6-2.5M15 22v-3.5q0-1.5-1-2c6-.5 7-5.5 4-9q.6-2-.1-3.5L14 5a12 12 0 0 0-4 0L6 4q-.6 1.5 0 3.5c-3 3.5-2 8.5 4 9q-1 .5-1 2"/></svg><span>GitHub<small>Jefoze</small></span></a></li>
+    <li><a href="https://jefoze.vercel.app/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span><span data-i18n="dlg.site">Сайт</span><small>jefoze.vercel.app</small></span></a></li>
+    <li><button id="copy-discord"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5 6 6q-3 4-4 11l5 2 2-3m6-11 3 1q3 4 4 11l-5 2-2-3M7 8q5-2 10 0M7 15q5 3 10 0"/><path stroke-width="3" d="M9 12v.5m6-.5v.5"/></svg><span>Discord<small>Jefoze</small></span></button></li>
   </ul>
 </dialog>
 <script>
@@ -270,7 +235,7 @@ try{if(localStorage.getItem('jz-lang')==='en')document.documentElement.lang='en'
       'proj.trade':'JefTrade для Paper 1.21.8 — плагин безопасного обмена между игроками предметами, валютой и опытом с защитой от дюпов и обмана.',
       'proj.coins':'JefCoins для Paper 1.21.6+ — плагин экономики с банковским меню, переводами между игроками и историей транзакций.',
       'tag.cameras':'Камеры','tag.closed':'Закрытый код','tag.cosmetics':'Косметика','tag.currency':'Валюта','tag.economy':'Экономика','tag.open':'Открытый код',
-      'projects.note':'<b>Почему GribCam и GCosmetics закрыты.</b> Эти плагины сделаны на заказ, и заказчик попросил сохранить исходный код конфиденциальным. Код JefCases, JefTrade и JefCoins открыт — его можно посмотреть на <a href="https://github.com/Jefoze" target="_blank" rel="noopener">GitHub</a>.',
+      'projects.note':'<b>Открытый код есть только у JefTrade и JefCoins.</b> Исходники GribCam, GCosmetics и JefCases закрыты. В двух проектах я сохраняю уникальный код в тайне, в третьем — не публикую его по просьбе автора.',
       'prices.h2':'Услуги и цены','prices.sub':'Итоговая цена зависит от задачи и сложности плагина. Называю её до начала работы.',
       'price.setup':'Установка и настройка','price.setup1':'Установлю плагин и полностью настрою его под ваш сервер.','price.setup2':'Цена зависит от объёма настройки.',
       'price.dev':'Разработка плагина','price.dev1':'Напишу плагин под вашу идею — от небольшой утилиты до сложной системы.','price.dev2':'Цена зависит от сложности плагина.',
@@ -308,7 +273,7 @@ try{if(localStorage.getItem('jz-lang')==='en')document.documentElement.lang='en'
       'proj.trade':'JefTrade for Paper 1.21.8 is a secure player-to-player trading plugin for items, currency and experience, with anti-dupe and anti-scam protection.',
       'proj.coins':'JefCoins for Paper 1.21.6+ is an economy plugin with a graphical bank, player transfers and transaction history.',
       'tag.cameras':'Cameras','tag.closed':'Closed source','tag.cosmetics':'Cosmetics','tag.currency':'Currency','tag.economy':'Economy','tag.open':'Open source',
-      'projects.note':'<b>Why GribCam and GCosmetics are closed.</b> These plugins were commissioned, and the client asked to keep the source code private. The code of JefCases, JefTrade and JefCoins is open — you can browse it on <a href="https://github.com/Jefoze" target="_blank" rel="noopener">GitHub</a>.',
+      'projects.note':'<b>Only JefTrade and JefCoins are open source.</b> GribCam, GCosmetics and JefCases are closed source. I keep two codebases private to protect their unique implementations and the third at the author’s request.',
       'prices.h2':'Services & pricing','prices.sub':"The final price depends on the task and the plugin's complexity. I quote it before any work starts.",
       'price.setup':'Setup & configuration','price.setup1':"I'll install a plugin and fully configure it for your server.",'price.setup2':'Price depends on the amount of configuration.',
       'price.dev':'Plugin development','price.dev1':"I'll write a plugin for your idea — from a small utility to a complex system.",'price.dev2':"Price depends on the plugin's complexity.",
@@ -353,8 +318,8 @@ try{if(localStorage.getItem('jz-lang')==='en')document.documentElement.lang='en'
 
   function applyTheme(th){
     document.documentElement.setAttribute('data-theme',th);
-    metaTheme.setAttribute('content',th==='dark'?'#141b17':'#f6f3ec');
-    try{localStorage.setItem('jz-theme',th)}catch(e){}
+    metaTheme.setAttribute('content',th==='dark'?'#080719':'#f6f3ec');
+    try{localStorage.setItem('studio-theme',th)}catch(e){}
     syncUI();
   }
 
@@ -375,44 +340,105 @@ try{if(localStorage.getItem('jz-lang')==='en')document.documentElement.lang='en'
   themeBtn.addEventListener('click',function(){applyTheme(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark')});
 
   /* ---------- dialog ---------- */
-  document.querySelectorAll('.js-soc').forEach(function(b){b.addEventListener('click',function(){if(d.showModal){d.showModal()}else{d.setAttribute('open','')}})});
+  document.querySelectorAll('.js-soc').forEach(function(b){b.addEventListener('click',function(){copyDiscord.title=cur.lang==="en"?"Copy Discord username":"Скопировать имя Discord";if(d.showModal){d.showModal()}else{d.setAttribute('open','')}})});
   closeBtn.addEventListener('click',function(){d.close()});
   d.addEventListener('click',function(e){if(e.target===d){d.close()}});
 
   /* ---------- project details ---------- */
   var PROJECTS={
     gribcam:{
-      image:'src/GribCam.png',code:null,status:null,
+      image:'src/GribCam.png',code:null,status:{ru:'Закрытый код',en:'Closed source'},
       ru:{title:'GribCam',description:'GribCam — это плагин для создания кинематографических камер, аналогичных тем, что используются в магазине Minecraft. Плагин позволяет серверу управлять обзором игрока через плавные переходы, фиксированные точки и анимированные траектории, создавая эффект профессиональной съёмки без установки модов на клиент. Внутри предусмотрены настраиваемые камеры, привязка к локациям и сущностям, плавное интерполирование движения и поворотов, режимы следования и облёта, а также интеграция с событиями сервера для показа рекламных роликов, туториалов и презентаций. Всё управление происходит на стороне сервера, что делает просмотр доступным любому игроку без дополнительных модификаций. Плагин ориентирован на Paper 1.21.x и Java 21.'},
       en:{title:'GribCam',description:'GribCam is a plugin for creating cinematic cameras similar to those used in the Minecraft store. The server controls the player\'s view through smooth transitions, fixed points and animated trajectories, creating a professional filming effect without client-side mods. It includes configurable cameras, binding to locations and entities, smooth interpolation of movement and rotation, follow and flyby modes, and integration with server events for ads, tutorials and presentations. Everything is handled server-side, so any player can watch without extra modifications. Targeted at Paper 1.21.x and Java 21.'}
     },
     gcosmetics:{
-      image:'src/GCosmetics.png',code:null,status:null,
+      image:'src/GCosmetics.png',code:null,status:{ru:'Закрытый код',en:'Closed source'},
       ru:{title:'GCosmetics',description:'GCosmetics — это плагин на косметику для Paper 1.21.x и Java 21, добавляющий визуальные украшения без влияния на геймплей. Игрокам доступны шапки, предметы в руку (посох, магический посох, трезубец и другие), рюкзаки и прочие косметические элементы, которые отображаются на модели персонажа и в инвентаре. Внутри реализованы категории косметики, меню выбора и предпросмотра, привязка к правам и валюте, сохранение выбранных элементов между сессиями, а также поддержка кастомных моделей и текстур через ресурспак. Система проверяет права и слоты, предотвращает конфликты экипировки и позволяет администраторам выдавать и отзывать косметику. Плагин интегрируется с экономикой и правами сервера, делая кастомизацию персонажа доступной без модов на клиенте.'},
       en:{title:'GCosmetics',description:'GCosmetics is a cosmetics plugin for Paper 1.21.x and Java 21 that adds visual decorations without affecting gameplay. Players can use hats, hand-held items (staff, magic staff, trident and others), backpacks and other cosmetic elements displayed on the character model and in the inventory. It includes cosmetic categories, selection and preview menus, permission and currency binding, persistence of selected items between sessions, and support for custom models and textures via resource pack. The system checks permissions and slots, prevents equipment conflicts and lets administrators grant and revoke cosmetics. The plugin integrates with the server economy and permissions, making character customization available without client mods.'}
     },
     jeftrade:{
-      image:'src/JefTrade.png',code:'https://github.com/Jefoze/JefTrade',bm:'https://black-minecraft.com/resources/jeftrade-bezopasnyj-obmen-mezhdu-igrokami-paper-1-21-8-gui-anti-dupe-economy.11723/',status:null,
+      image:'src/JefTrade.png',code:'https://github.com/Jefoze/JefTrade',bm:'https://black-minecraft.com/resources/jeftrade-bezopasnyj-obmen-mezhdu-igrokami-paper-1-21-8-gui-anti-dupe-economy.11723/',status:{ru:'Открытый код',en:'Open source'},
       ru:{title:'JefTrade',description:'JefTrade — безопасный обмен между игроками для Paper 1.21.8 с современным GUI. Обмен предметами, валютой и опытом, двухэтапное подтверждение с таймером, защита от дюпов и мошенничества, налоги, журнал транзакций и API для разработчиков. Требуется Java 21.'},
       en:{title:'JefTrade',description:'JefTrade is a secure player-to-player trading system for Paper 1.21.8 with a modern GUI. Trade items, currency and experience with two-step confirmation and a countdown, anti-dupe and anti-scam protection, trade taxes, a transaction journal and a developer API. Requires Java 21.'}
     },
     jefcoins:{
-      image:'src/JefCoins.png',code:'https://github.com/Jefoze/JefCoins',bm:'https://black-minecraft.com/resources/jefcoins-sovremennaja-sistema-ehkonomiki-dlja-paper.11744/',status:null,
+      image:'src/JefCoins.png',code:'https://github.com/Jefoze/JefCoins',bm:'https://black-minecraft.com/resources/jefcoins-sovremennaja-sistema-ehkonomiki-dlja-paper.11744/',status:{ru:'Открытый код',en:'Open source'},
       ru:{title:'JefCoins',description:'JefCoins — плагин экономики для Paper 1.21.6+ с банковским GUI. Переводы между игроками (в том числе офлайн), история операций, SQLite и MySQL, интеграции с Vault и PlaceholderAPI, админ-инструменты и защита от повторного выполнения операций. Требуется Java 21; Spigot и Folia не поддерживаются.'},
       en:{title:'JefCoins',description:'JefCoins is an economy plugin for Paper 1.21.6+ with a bank GUI. Player transfers (including offline), transaction history, SQLite/MySQL, Vault and PlaceholderAPI support, admin tools and protection against duplicate operations. Requires Java 21; Spigot and Folia are not supported.'}
     },
     jefcases:{
-      image:'src/JefCases.png',status:{ru:'Release',en:'Release'},
+      image:'src/JefCases.png',status:{ru:'Закрытый код',en:'Closed source'},
       ru:{title:'JefCases',description:'JefCases — система открытия кейсов для Paper с современным интерфейсом, без использования сундуков. Несколько разных анимаций (колесо фортуны, слот-машина, лента наград), награды разной редкости: предметы, привилегии, валюта. Результат определяется сервером, оформление работает через ресурспак — моды на клиенте не нужны.'},
       en:{title:'JefCases',description:'JefCases is a case-opening system for Paper with a modern interface and no chests. It has several different animations (wheel of fortune, slot machine, reward reel) and rewards of different rarities: items, privileges and currency. The result is decided by the server, and the visuals use a resource pack — no client-side mods needed.'}
     }
   };
+  const ids=Array.from(document.querySelectorAll('.project-more'),b=>b.dataset.project)
+  const slide = projectDialog.querySelector('.case-scroll')
+  let transition = null
+
+  function shiftCase(step) {
+    const index = (ids.indexOf(currentProjectId) + step + ids.length) % ids.length
+    if (transition) transition()
+    if (reduce) return openProject(ids[index])
+
+    const previous = slide.cloneNode(true)
+    previous.inert = true
+    previous.setAttribute('aria-hidden', 'true')
+    previous.style.position = 'absolute'
+    previous.style.top = slide.offsetTop + 'px'
+    previous.style.width = '100%'
+    previous.style.height = slide.offsetHeight + 'px'
+    slide.after(previous)
+    previous.scrollTop = slide.scrollTop
+    openProject(ids[index])
+
+    const timing = {duration: 540, easing: 'cubic-bezier(.22,.72,.22,1)'}
+    const outgoing = previous.animate([
+      {transform: 'translateX(0)'},
+      {transform: 'translateX(' + (-100 * step) + '%)'}
+    ], {...timing, fill: 'forwards'})
+    const incoming = slide.animate([
+      {transform: 'translateX(' + (100 * step) + '%)'},
+      {transform: 'translateX(0)'}
+    ], timing)
+    transition = () => {
+      incoming.onfinish = null
+      incoming.cancel()
+      outgoing.cancel()
+      previous.remove()
+      transition = null
+    }
+    incoming.onfinish = transition
+  }
+  projectDialog.addEventListener('close', () => transition?.())
+  const prev=document.getElementById('prev-case'),next=document.getElementById('next-case')
+  prev.onclick=()=>shiftCase(-1)
+  next.onclick=()=>shiftCase(1)
+  projectDialog.onkeydown=e=>{
+    if(e.key==='ArrowLeft')shiftCase(-1)
+    if(e.key==='ArrowRight')shiftCase(1)
+  }
+  document.getElementById('expand-case').onclick=()=>document.querySelector('[data-project="'+currentProjectId+'"]').closest('article').querySelector('.project-shot').click()
   function openProject(id){
     var item=PROJECTS[id];if(!item)return;
     currentProjectId=id;
     var copy=item[cur.lang]||item.ru;
     projectTitle.textContent=copy.title;
-    projectDescription.textContent=copy.description;
+    const en=cur.lang==='en'
+    prev.ariaLabel=en?'Previous project':'Предыдущий проект'
+    next.ariaLabel=en?'Next project':'Следующий проект'
+    projectClose.ariaLabel=t('dlg.close')
+    document.getElementById('case-count').textContent='0'+(ids.indexOf(id)+1)+' / 0'+ids.length
+    const sentences=copy.description.split(/(?<=[.!?])\s+(?=[А-ЯЁA-Z])/)
+    projectDescription.replaceChildren()
+    for(let i=0;i<sentences.length;){
+      const p=document.createElement('p'),n=i===0?1:2
+      p.textContent=sentences.slice(i,i+n).join(' ')
+      projectDescription.append(p)
+      i+=n
+    }
+    projectStatus.classList.toggle('public-code',!!item.code)
+    projectDialog.querySelector('.case-scroll').scrollTop=0
     /* Reuse the exact image URL already loaded by the matching project card.
        This avoids broken paths in the details dialog when the page is hosted
        from a nested route or the asset URL is resolved differently. */
@@ -449,7 +475,7 @@ try{if(localStorage.getItem('jz-lang')==='en')document.documentElement.lang='en'
   burger.addEventListener('click',function(){setMenu(!navEl.classList.contains('open'))});
   navEl.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
   document.addEventListener('click',function(e){if(navEl.classList.contains('open')&&!e.target.closest('header'))setMenu(false)});
-  addEventListener('keydown',function(e){if(e.key==='Escape'){setMenu(false);closeProject()}});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&!document.querySelector('#zoom[open]')){setMenu(false);closeProject()}});
   addEventListener('resize',function(){if(innerWidth>820)setMenu(false)});
 
   /* ---------- scroll reveals + counters ---------- */
@@ -491,5 +517,148 @@ try{if(localStorage.getItem('jz-lang')==='en')document.documentElement.lang='en'
 })();
 
 </script>
-</body>
+<dialog id="zoom"><button type="button" class="x">×</button><img alt=""></dialog>
+<script>
+const copyDiscord = document.getElementById('copy-discord')
+const discordName = copyDiscord.querySelector('small')
+discordName.setAttribute('aria-live','polite')
+let resetCopy
+copyDiscord.onclick = async () => {
+  const english = document.documentElement.lang === 'en'
+  try {
+    await navigator.clipboard.writeText('Jefoze')
+    discordName.textContent = english ? 'Copied!' : 'Скопировано!'
+    clearTimeout(resetCopy)
+    resetCopy = setTimeout(() => discordName.textContent = 'Jefoze', 1700)
+  } catch {
+    const selection = window.getSelection()
+    selection.selectAllChildren(discordName)
+  }
+}
+const zoom=document.querySelector('#zoom'),photo=zoom.querySelector('img')
+for(const card of document.querySelectorAll('.project-card')){
+ const shot=card.querySelector('.project-shot'),img=shot.querySelector('img'),info=document.createElement('div')
+ info.className='caption'
+ info.append(...Array.from(card.children).slice(1))
+ card.append(info)
+ const print=document.createElement('span')
+ print.className='print'
+ print.append(...shot.childNodes)
+ shot.append(print)
+ const motion=matchMedia('(prefers-reduced-motion: no-preference)')
+ function flatten(){
+   shot.classList.remove('tilting')
+   print.style.removeProperty('transform')
+ }
+ shot.addEventListener('pointermove',e=>{
+   if(e.pointerType==='touch'||!motion.matches)return
+   const rect=shot.getBoundingClientRect()
+   const x=(e.clientX-rect.left)/rect.width,y=(e.clientY-rect.top)/rect.height
+   shot.classList.add('tilting')
+   print.style.transform='perspective(1150px) rotateX('+((.5-y)*14)+'deg) rotateY('+((x-.5)*18)+'deg) scale(1.023)'
+   print.style.setProperty('--shineX',x*100+'%')
+   print.style.setProperty('--shineY',y*100+'%')
+ })
+ for(const event of ['pointerleave','pointercancel']) shot.addEventListener(event,flatten)
+ motion.addEventListener('change',flatten)
+ window.addEventListener('blur',flatten)
+ shot.onclick=()=>{
+ flatten()
+ photo.src=img.src
+ photo.alt=card.querySelector('h3').textContent
+ zoom.setAttribute('aria-label',photo.alt)
+ zoom.querySelector('button').ariaLabel=document.documentElement.lang==='ru'?'Закрыть':'Close'
+ zoom.showModal()
+ }
+}
+zoom.onclick=()=>zoom.close()
+if('IntersectionObserver' in window){
+ const watcher=new IntersectionObserver(entries=>{
+  for(const entry of entries){
+   const node=entry.target
+   if(entry.isIntersecting)node.classList.add('arrived')
+   else if(entry.boundingClientRect.top>=innerHeight||entry.boundingClientRect.bottom<=0)node.classList.remove('arrived')
+  }
+ },{threshold:[0,.12]})
+ document.querySelectorAll('.cards article').forEach(node=>{
+  node.classList.add('reveal-case')
+  watcher.observe(node)
+ })
+}
+</script><script src="/portfolio/assets/three.min.js"></script><script>(()=>{
+if(!window.THREE || !document.createElement("canvas").getContext("webgl2")){document.querySelector(".spin").style.visibility="hidden";return}
+const T=THREE,box=document.querySelector('.stage'),r=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true}),scene=new T.Scene(),camera=new T.PerspectiveCamera(30,1,.1,100)
+camera.position.set(0,.35,12);camera.lookAt(0,0,0)
+const group=(p,x=0,y=0,z=0)=>{let g=new T.Group;p.add(g);g.position.set(x,y,z);return g}
+const bot=group(scene),head=group(bot,0,.85),body=group(bot,0,-1.06)
+const orange=0xff5006,black=0x17181e,steel=0x50505b,white=0xffefce,mint=0x7affdc
+function mesh(p,geo,c,x,y,z){
+let m=new T.Mesh(geo,new T.MeshStandardMaterial({color:c,roughness:c===black?.27:.34,metalness:c===steel?.65:.13}))
+p.add(m);m.position.set(x,y,z);return m}
+function block(p,c,x,y,z,w,h,d,a){
+let geo=new T.BoxGeometry(w,h,d,16,16,16),v=geo.attributes.position,n=geo.attributes.normal
+let max=new T.Vector3(w/2-a,h/2-a,d/2-a),min=max.clone().negate()
+for(let i=0;i<v.count;i++){let b=new T.Vector3().fromBufferAttribute(v,i),q=b.clone().clamp(min,max),u=b.sub(q).normalize()
+n.setXYZ(i,u.x,u.y,u.z);q.addScaledVector(u,a);v.setXYZ(i,q.x,q.y,q.z)}
+return mesh(p,geo,c,x,y,z)}
+function ball(p,c,x,y,z,a){return mesh(p,new T.SphereGeometry(a,40,28),c,x,y,z)}
+function disc(p,c,x,y,z,a,h){let m=mesh(p,new T.CylinderGeometry(a,a,h,48),c,x,y,z);m.rotation.z=Math.PI/2;return m}
+block(head,orange,0,0,0,3.7,2.65,2.25,.68)
+block(head,0x9b2908,0,0,.759,3.42,2.34,1,.49)
+block(head,black,0,0,.84,3.33,2.25,1,.49)
+block(head,0x080e18,0,0,.99,3.13,2.06,.86,.429)
+const eyes=[]
+for(let s of [-1,1]){
+let eye=block(head,mint,s*.59,.06,1.436,.33,.73,.29,.144);eye.material.emissive.setHex(0x46ffcf);eyes.push(eye)
+for(let i=0;i<3;i++)block(head,0xff7542,s*(.88+i*.1),-.32,1.42,.043,.13,.05,.02).rotation.z=-.28
+disc(head,black,s*1.84,0,0,.77,.26)
+disc(head,steel,s*1.99,0,0,.65,.1)
+disc(head,orange,s*2.08,0,0,.58,.17)
+disc(head,black,s*2.18,0,0,.27,.04)
+disc(head,white,s*2.21,0,0,.13,.035)
+let arm=group(body,s*.99,.18,0);arm.rotation.z=s*.52
+ball(arm,steel,0,0,0,.34);block(arm,orange,0,-.43,0,.69,.86,.79,.32)
+ball(arm,black,0,-.9,0,.32);ball(arm,black,-s*.22,-.83,.19,.17)
+let foot=group(body,s*.52,-.88,.08);foot.rotation.x=s*.32;foot.rotation.z=s*.16
+block(foot,black,0,0,0,.6,.6,.61,.21);block(foot,orange,0,-.3,.12,.87,.63,1.16,.3);block(foot,black,0,-.55,.12,.81,.21,1.08,.1)
+}
+block(head,black,.97,1.36,-.13,.4,.27,.42,.12)
+block(head,steel,.97,1.66,-.13,.108,.65,.108,.05)
+ball(head,orange,.97,2,-.13,.205)
+for(let j=-2;j<=2;j++)block(head,black,j*.25,0,-1.12,.12,.64,.06,.029)
+block(body,black,0,.53,0,1.25,.62,1,.26)
+block(body,orange,0,-.1,0,1.89,1.32,1.39,.45)
+block(body,black,0,-.06,.68,1.08,.55,.16,.079)
+for(let s of [-1,1])for(let i of [-1,1])block(body,white,.27*s,.078*i-.06,.78,.22,.067,.05,.024).rotation.z=-s*i*.63
+block(body,white,0,-.06,.78,.06,.35,.05,.024).rotation.z=-.27
+scene.add(new T.HemisphereLight(0xfffaff,0xffcfab,1.42))
+function light(x,y,z,c,k){let l=new T.DirectionalLight(c,k);l.position.set(x,y,z);scene.add(l)}
+light(-4,6,4,0xfff4df,2.35);light(3,4,-4,0xffe2b5,4);light(4,1,2,0xd1dcff,.65)
+const canvas=r.domElement
+function size(){r.setPixelRatio(Math.min(devicePixelRatio,1.8));r.setSize(box.offsetWidth,box.offsetWidth)}
+size();addEventListener('resize',size)
+let angle=-.35,drag=null,px=0,py=0,reduce=matchMedia('(prefers-reduced-motion: reduce)'),visible=true
+box.onpointerdown=e=>{drag=e.clientX;box.setPointerCapture(e.pointerId)}
+box.onlostpointercapture=()=>drag=null
+addEventListener('pointermove',e=>{if(drag!==null){angle+=(e.clientX-drag)*.015;drag=e.clientX}
+px=e.clientX/innerWidth-.5;py=e.clientY/innerHeight-.5})
+box.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();angle+=e.key==='ArrowLeft'?-.4:.4}}
+box.ondblclick=()=>angle=-.35
+bot.rotation.y=angle
+function render(ms){
+let t=reduce.matches?0:ms*.001
+bot.rotation.y+=(angle-bot.rotation.y)*.18
+bot.rotation.z=.09+.034*Math.sin(t*1.7)
+bot.position.y=-.25+Math.sin(t*1.85)*.115
+head.rotation.y=reduce.matches?0:px*.51;head.rotation.x=.06+(reduce.matches?0:py*.39)
+eyes.forEach(m=>m.scale.y=1-.94*Math.pow(Math.max(0,Math.sin(t*1.61)),140))
+r.render(scene,camera)}
+render(0);box.replaceChildren(canvas)
+new IntersectionObserver(([e])=>visible=e.isIntersecting).observe(box)
+let last=0
+function loop(ms){if(visible&&ms-last>24){render(ms);last=ms}requestAnimationFrame(loop)}requestAnimationFrame(loop)
+})()
+
+</script></body>
 </html>
+
